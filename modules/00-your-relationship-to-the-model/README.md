@@ -39,7 +39,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 
 | Org | You hand them | They hand you | Your nearest counterpart |
 |-----|---------------|---------------|--------------------------|
-| AI Workforce | Reliable, fast, well-documented AI tools with clear limits, so a working day doesn't stall on an outage or a rate limit | Real usage patterns and pain points (latency, limits, outages) from people whose day depends on the tools | [AI-Augmented Product Manager](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning) |
+| AI Workforce | Reliable, fast, well-documented AI tools with clear limits, so a working day doesn't stall on an outage or a rate limit | Real usage patterns and pain points (latency, limits, outages) from people whose day depends on the tools | [AI-Augmented Consultant](https://github.com/ai-workforce-curriculum/ai-augmented-consultant-learning) |
 | AI Startup | Unit economics: what each request, user, or customer costs to serve, and how that changes with scale | Growth forecasts, cost targets, and reliability commitments that set the platform's budget | [Co-Founder / CTO](https://github.com/ai-startup-curriculum/cto-curriculum) |
 | AI Governance | Audit logs, access controls, data-residency guarantees, and evidence that controls actually run in production | Control requirements (logging, access, retention, residency) and the evidence they need to produce | [AI Assurance Engineer](https://github.com/ai-governance-curriculum/ai-evaluation-engineer-learning) |
 | AI Engineering | Serving endpoints with known latency, throughput, rate limits, and cost per call, plus the telemetry to debug them | Traffic shapes, latency budgets, and model-mix requirements, so capacity and routing match how the product actually calls models | [Forward Deployed AI Engineer](https://github.com/ai-engineering-curriculum/forward-deployed-engineer-learning) |
@@ -48,7 +48,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 ## Your ladder
 
 - **Before this role:** [AI/ML Platform Engineer](https://github.com/AI-Infra-Curriculum/ai-infra-ml-platform-learning), [MLOps Engineer](https://github.com/AI-Infra-Curriculum/ai-infra-mlops-learning), [Senior AI Infrastructure Engineer](https://github.com/AI-Infra-Curriculum/ai-infra-senior-engineer-learning)
-- **Alongside it (same level):** [AI Inference Engineer](https://github.com/AI-Infra-Curriculum/ai-infra-inference-engineer-learning), [AI Reliability Engineer (AI SRE)](https://github.com/AI-Infra-Curriculum/ai-infra-sre-learning)
+- **Alongside it (same level):** [AI Inference Engineer](https://github.com/AI-Infra-Curriculum/ai-infra-inference-engineer-learning), [AI Network Engineer](https://github.com/AI-Infra-Curriculum/ai-infra-ai-network-engineer-learning), [AI Reliability Engineer (AI SRE)](https://github.com/AI-Infra-Curriculum/ai-infra-sre-learning)
 - **After this role:** [AI Infrastructure Team Lead](https://github.com/AI-Infra-Curriculum/ai-infra-team-lead-learning)
 
 ## Scenario: One model upgrade, six orgs
